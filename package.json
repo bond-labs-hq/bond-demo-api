@@ -1,0 +1,12 @@
+{
+  "name": "bond-demo-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "API de la tienda de café de demo de bond-orchestrator",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
